@@ -21,7 +21,7 @@ Predict whether an individual may experience depression based on demographic inf
 
 ## 📁 Project Structure
 ```bash
-mental-health-project/
+Mental-health-survey/
 
 ├── data/
 │ ├── train.csv
@@ -52,8 +52,8 @@ mental-health-project/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd mini_project-6
+   git clone https://github.com/gomathiraja1989/Mental-health-survey
+   cd gomathiraja1989/Mental-health-survey
    ```
 2. **Install Dependencies**
     ```bash
@@ -77,3 +77,4 @@ mental-health-project/
 - **F1-Score:** Balance between precision and recall
 
 - **Bias Evaluation:** Fairness across demographic groups
+
